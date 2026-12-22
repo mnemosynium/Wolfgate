@@ -498,6 +498,7 @@ Skipped ("dirty-disposed").
 - [`Content.IntegrationTests/Tests/_WG/Wolfmed/WolfmedBluntWoundTest.cs`](../../../Content.IntegrationTests/Tests/_WG/Wolfmed/WolfmedBluntWoundTest.cs)
 - [`Content.IntegrationTests/Tests/_WG/Wolfmed/WolfmedBobMeleeSoundsTest.cs`](../../../Content.IntegrationTests/Tests/_WG/Wolfmed/WolfmedBobMeleeSoundsTest.cs)
 - [`Content.IntegrationTests/Tests/_WG/Wolfmed/WolfmedBobSoundsTest.cs`](../../../Content.IntegrationTests/Tests/_WG/Wolfmed/WolfmedBobSoundsTest.cs)
+- [`Content.IntegrationTests/Tests/_WG/Wolfmed/WolfmedBombCollarRangeTest.cs`](../../../Content.IntegrationTests/Tests/_WG/Wolfmed/WolfmedBombCollarRangeTest.cs)
 - [`Content.IntegrationTests/Tests/_WG/Wolfmed/WolfmedBorgInstrumentsTest.cs`](../../../Content.IntegrationTests/Tests/_WG/Wolfmed/WolfmedBorgInstrumentsTest.cs)
 - [`Content.IntegrationTests/Tests/_WG/Wolfmed/WolfmedBrainTest.cs`](../../../Content.IntegrationTests/Tests/_WG/Wolfmed/WolfmedBrainTest.cs)
 - [`Content.IntegrationTests/Tests/_WG/Wolfmed/WolfmedBugfixPassTest.cs`](../../../Content.IntegrationTests/Tests/_WG/Wolfmed/WolfmedBugfixPassTest.cs)
