@@ -24,10 +24,10 @@ public sealed class ShotBehindShooterTest
 
         await server.WaitPost(() =>
         {
-            var shooter = em.SpawnEntity("MobHuman", origin);
-            behind = em.SpawnEntity("MobHuman", origin.Offset(new Vector2(-distance, 0f)));
-            front = em.SpawnEntity("MobHuman", origin.Offset(new Vector2(2f, 0f)));
-            var bullet = em.SpawnEntity("Bullet762x51mmFMJ", origin);
+            var shooter = em.Spawn("MobHuman", origin);
+            behind = em.Spawn("MobHuman", origin.Offset(new Vector2(-distance, 0f)));
+            front = em.Spawn("MobHuman", origin.Offset(new Vector2(2f, 0f)));
+            var bullet = em.Spawn("Bullet762x51mmFMJ", origin);
             em.System<SharedGunSystem>().ShootProjectile(bullet, Vector2.UnitX, Vector2.Zero, shooter, shooter);
         });
         await server.WaitRunTicks(10);
